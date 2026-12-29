@@ -6,12 +6,13 @@ public class ApiRateLimiter {
     private int currentRequestCount;
     ApiRateLimiter(String apiKey, int maxRequestsPerMinute){
         this.apiKey = apiKey;
-        this.maxRequestsPerMinute = maxRequestsPerMinute;
+        //this.maxRequestsPerMinute = maxRequestsPerMinute;
         this.currentRequestCount = 0;
         if(maxRequestsPerMinute <= 0) {
             this.maxRequestsPerMinute = 10;
             System.out.println("Do not create a broken limiter");
         }
+        else this.maxRequestsPerMinute = maxRequestsPerMinute;
     }
     public boolean allowRequest(){
         if(currentRequestCount < maxRequestsPerMinute){
