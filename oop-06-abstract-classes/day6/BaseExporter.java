@@ -1,6 +1,7 @@
 package day6;
 // Abstract class: common blueprint for related classes but don't want to create object for that blueprint
 // Abstract classes cannot be instantiated, no object
+// Abstract method has no-body;
 import java.util.List;
 
 public abstract class BaseExporter {
